@@ -2,7 +2,7 @@
 chcp 65001 >nul
 setlocal
 set "TIKTOK_URL=https://www.tiktok.com"
-set "PERF_FLAGS=--disable-gpu --renderer-process-limit=2 --process-per-site --disk-cache-size=104857600 --disable-features=OptimizationHints,Translate"
+set "PERF_FLAGS=--disable-gpu --renderer-process-limit=2 --process-per-site --disk-cache-size=104857600 --disable-features=OptimizationHints,Translate --autoplay-policy=no-user-gesture-required"
 
 :: Fallback launcher for old Windows 8 GPU drivers that cause stuttering or black/green video frames
 if exist "%ProgramFiles%\Supermium\chrome.exe" (

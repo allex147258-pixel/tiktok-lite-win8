@@ -2,7 +2,7 @@
 chcp 65001 >nul
 setlocal
 set "TIKTOK_URL=https://www.tiktok.com"
-set "PERF_FLAGS=--renderer-process-limit=2 --process-per-site --disk-cache-size=104857600 --disable-features=OptimizationHints,Translate"
+set "PERF_FLAGS=--renderer-process-limit=2 --process-per-site --disk-cache-size=104857600 --disable-features=OptimizationHints,Translate --autoplay-policy=no-user-gesture-required"
 
 :: 1) Supermium (Best up-to-date Chromium 32-bit browser for Windows 8)
 if exist "%ProgramFiles%\Supermium\chrome.exe" (
