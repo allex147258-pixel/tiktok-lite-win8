@@ -3,7 +3,8 @@
 مشغّل فيديوهات عمودي يشبه تيك توك مع ميزة **تثبيت الفيديوهات**، خفيف جداً ويعمل بسلاسة على **ويندوز 8 (32-بت)** بدون إنترنت أو مكتبات ثقيلة.
 
 ## تحميل مباشر
-* حمّل ملف **`tiktok_lite_win8.zip`** من صفحة [Releases](https://github.com/allex147258-pixel/tiktok-lite-win8/releases/latest).
+* **[اضغط هنا لتحميل ملف ZIP مباشرة (v1.0.0)](https://github.com/allex147258-pixel/tiktok-lite-win8/archive/refs/tags/v1.0.0.zip)**
+* أو من صفحة [Releases](https://github.com/allex147258-pixel/tiktok-lite-win8/releases/latest) (اختر **Source code (zip)**).
 * فك الضغط ثم اضغط مرتين على **`Run_TikLite.bat`** (أو افتح `index.html` مباشرة في المتصفح).
 
 ## المميزات
